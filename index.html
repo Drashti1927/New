@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Operation: Forgive Me ❤️</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Trebuchet MS', sans-serif;
+  background: linear-gradient(135deg,#ffe1e9,#fff0d9,#f8dfff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #633d50;
+}
+.card {
+  background: rgba(255,255,255,.85);
+  width: 100%;
+  max-width: 440px;
+  padding: 35px 25px;
+  border-radius: 28px;
+  text-align: center;
+  box-shadow: 0 15px 50px #b77b9640;
+  animation: appear .8s ease;
+}
+@keyframes appear {
+  from {opacity:0;transform:translateY(20px)}
+  to {opacity:1;transform:translateY(0)}
+}
+.emoji {font-size:55px;margin-bottom:10px}
+h1 {color:#d45d83;font-size:29px}
+p {line-height:1.7;font-size:16px}
+button {
+  border:0;
+  padding:14px 23px;
+  margin:9px 4px;
+  border-radius:30px;
+  background:#e9789c;
+  color:white;
+  font-size:15px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:.2s;
+}
+button:hover {transform:scale(1.05)}
+.secondary {background:#f5d6e1;color:#9e4f70}
+.hidden {display:none}
+.heart {font-size:28px;animation:beat 1s infinite}
+@keyframes beat {
+  50% {transform:scale(1.25)}
+}
+</style>
+</head>
+<body>
+
+<div class="card" id="page1">
+  <div class="emoji">🥺👉👈</div>
+  <h1>Hey, you.</h1>
+  <p>
+    A very important announcement has been made.<br>
+    Your favourite idiot has something to confess.
+  </p>
+  <p><b>Will you hear him out?</b></p>
+  <button onclick="showPage(2)">Okay, go on 🙄</button>
+  <button class="secondary" onclick="alert('PLEASEEE 😭 just 2 minutes')">No. 😤</button>
+</div>
+
+<div class="card hidden" id="page2">
+  <div class="emoji">🚨</div>
+  <h1>Official Idiot Report</h1>
+  <p>
+    Suspect: Your boyfriend.<br>
+    Crime: Saying something stupid without thinking.<br>
+    Motive: Apparently having 2 brain cells and both being on vacation.
+  </p>
+  <p>
+    Verdict: Guilty. Extremely guilty.
+  </p>
+  <button onclick="showPage(3)">Continue to the apology ❤️</button>
+</div>
+
+<div class="card hidden" id="page3">
+  <div class="emoji">💗</div>
+  <h1>But seriously...</h1>
+  <p>
+    I saw that word in a reel and stupidly repeated it
+    without thinking about what it meant or how it would make you feel.
+  </p>
+  <p>
+    I'm not saying that to excuse it. I know it was wrong,
+    and I'm genuinely sorry.
+  </p>
+  <p>
+    You deserve to be spoken to with love and respect,
+    especially by me. That word doesn't represent how I see you,
+    how I feel about you, or what you mean to me.
+  </p>
+  <p>
+    I can't take those words back, but I promise to be
+    more thoughtful with the words I choose.
+  </p>
+  <button onclick="showPage(4)">One last thing... 🥹</button>
+</div>
+
+<div class="card hidden" id="page4">
+  <div class="emoji">🧸</div>
+  <h1>A tiny reminder</h1>
+  <p>
+    You're my favourite person to annoy,
+    my favourite notification,
+    my favourite smile,
+    and my favourite human.
+  </p>
+  <p>
+    And no stupid word from a stupid reel
+    changes how precious you are to me.
+  </p>
+  <div class="heart">❤️</div>
+  <h2>Can I have a chance to make it up to you?</h2>
+  <button onclick="showPage(5)">Okay, I love you ❤️</button>
+  <button class="secondary" onclick="showPage(6)">Still mad 😤</button>
+</div>
+
+<div class="card hidden" id="page5">
+  <div class="emoji">😭💗</div>
+  <h1>YAYYYYY</h1>
+  <p>
+    I promise to use my brain before my mouth next time.
+    (Please note: this is a legally non-binding promise,
+    but a very sincere one.)
+  </p>
+  <p><b>I love you. I'm really sorry. ❤️</b></p>
+  <div class="heart">💞</div>
+</div>
+
+<div class="card hidden" id="page6">
+  <div class="emoji">🥺🌷</div>
+  <h1>That's okay.</h1>
+  <p>
+    You don't have to stop being upset just because
+    I made a cute little website.
+  </p>
+  <p>
+    Take your time. I'll still be here,
+    loving you and regretting my lack of brain cells.
+  </p>
+  <p><b>I'm sorry, sweetheart. ❤️</b></p>
+</div>
+
+<script>
+function showPage(n) {
+  document.querySelectorAll('.card').forEach(card =>
+    card.classList.add('hidden')
+  );
+  document.getElementById('page'+n).classList.remove('hidden');
+  window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
